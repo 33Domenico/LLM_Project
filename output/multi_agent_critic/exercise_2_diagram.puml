@@ -1,0 +1,21 @@
+@startuml
+class Office {}
+class Doctor {}
+class Patient {}
+class Appointment {
+  startTime
+  duration
+  category
+}
+class Schedule {}
+
+Doctor --> Office
+Patient --> Doctor
+Patient --> Appointment
+Appointment --> Doctor
+Appointment --> Office
+Patient --> Schedule
+Hospital +-- Office
+Doctor --> Schedule
+Office --> Schedule
+@enduml

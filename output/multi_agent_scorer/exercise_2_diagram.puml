@@ -1,0 +1,24 @@
+@startuml
+class Hospital {}
+class Office {}
+class Doctor {}
+class Patient {}
+class Appointment {
+  + type : String
+  + duration : Integer
+  + startDateTime : DateTime
+}
+class Schedule {}
+class Email {}
+
+Hospital -- Office
+Doctor -- Office : worksAt
+Doctor -- Schedule : association
+Schedule -- Office : association
+Patient -- Doctor : association
+Patient -- Schedule : association
+Patient -- Appointment : association
+Appointment -- Doctor : association
+Appointment -- Schedule : association
+Email -- Patient : association
+@enduml

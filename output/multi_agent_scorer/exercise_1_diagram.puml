@@ -1,0 +1,28 @@
+@startuml
+class UnderAgedUser {
+  + studentCard: String
+  + fullName: String
+}
+class AdultUser {
+  + idCard: String
+  + fullName: String
+}
+class Book {
+  + title: String
+  + author: String
+}
+class BorrowHistory {
+  + borrowDate: Date
+  - returnDate: Date
+}
+class Library {
+  + name: String
+  + location: String
+}
+UnderAgedUser --> Book
+AdultUser --> Book
+UnderAgedUser --> BorrowHistory
+AdultUser --> BorrowHistory
+BorrowHistory --> Book
+Library -- contains --> Book
+@enduml

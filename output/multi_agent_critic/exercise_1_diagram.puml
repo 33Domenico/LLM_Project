@@ -1,0 +1,25 @@
+@startuml
+class UnderAgedUser {
+  + fullName: String
+  + studentCard: String
+  + borrowingHistory: List<BorrowingRecord>
+}
+class AdultUser {
+  + fullName: String
+  + idCard: String
+  + borrowingHistory: List<BorrowingRecord>
+}
+class Book {
+  + title: String
+  + author: String
+}
+class Library {
+}
+class BorrowingRecord {
+  + borrowDate: Date
+}
+UnderAgedUser --> BorrowingRecord
+AdultUser --> BorrowingRecord
+BorrowingRecord --> Book
+Library --> Book
+@enduml

@@ -1,0 +1,17 @@
+{
+    "classes": {
+        "precision": 1.0,
+        "recall": 0.83,
+        "f1": 0.91
+    },
+    "attributes": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+    },
+    "relationships": {
+        "precision": 0.4,
+        "recall": 0.33,
+        "f1": 0.36
+    }
+}

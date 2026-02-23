@@ -1,0 +1,35 @@
+@startuml
+class Customer {
+  + id : String
+}
+class Account {
+}
+class ShoppingCart {
+}
+class Order {
+  + currentOrderStatus : String
+}
+class Payment {
+  + id : String
+}
+class Product {
+}
+class WebUser {
+  + loginName : String {id}
+  + state : String
+}
+class LineItem {
+  + quantity : int
+  + price : double
+}
+Customer -- Account
+Account -- ShoppingCart
+Account -- Order
+Customer --|> WebUser
+WebUser -- ShoppingCart
+Payment -- Account
+LineItem -- Product
+Order -- LineItem
+ShoppingCart -- LineItem
+Order -- Payment
+@enduml
